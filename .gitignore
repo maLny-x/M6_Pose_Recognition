@@ -1,0 +1,7 @@
+env/
+.vs/
+__pycache__/
+*.pt
+*.slnx
+*.avi
+*.json
